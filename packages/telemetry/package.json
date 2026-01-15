@@ -33,7 +33,7 @@
     "ci-info": "4.0.0",
     "core-js": "3.34.0",
     "envinfo": "7.11.0",
-    "systeminformation": "5.21.20",
+    "systeminformation": "5.27.14",
     "uuid": "9.0.1",
     "yargs": "17.7.2"
   },

@@ -28,7 +28,7 @@
     "fastify": "4.24.3",
     "fastify-raw-body": "4.3.0",
     "lodash": "4.17.21",
-    "qs": "6.11.2"
+    "qs": "6.14.2"
   },
   "devDependencies": {
     "@types/aws-lambda": "8.10.126",

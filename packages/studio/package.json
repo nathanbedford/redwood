@@ -34,7 +34,7 @@
     "core-js": "3.34.0",
     "dotenv": "16.3.1",
     "fast-json-parse": "1.0.3",
-    "fastify": "4.24.3",
+    "fastify": "5.8.3",
     "fastify-raw-body": "4.3.0",
     "graphql": "16.8.1",
     "graphql-scalars": "1.22.4",
